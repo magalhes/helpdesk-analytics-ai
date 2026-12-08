@@ -21,13 +21,13 @@ flowchart LR
 
 | PR | Módulo / Entrega | Status |
 |---|---|---|
-| `PR #01` | `P0.1` — Gerador base de tickets sintéticos + CI `pytest` | Em andamento |
+| [PR #01](https://github.com/magalhes/helpdesk-analytics-ai/pull/1) | `P0.1` — Gerador base de tickets sintéticos | Em andamento (Draft) · [Abrir Lab no Colab](https://colab.research.google.com/github/magalhes/helpdesk-analytics-ai/blob/pr/p0-1-gerador-base/labs/aula-P0.1-gerador-tickets-base.ipynb) |
 | `PR #02` | `P0.2` — Sazonalidade, picos, SLA causal e CSAT | Planejada |
 | `PR #03` | `L0.3` — Descrições em PT-BR via API Gemini + sujeira controlada | Planejada |
 | `PR #04` | `P0.3` — Pipeline de limpeza KDD (`bronze -> silver`) | Planejada |
 | `PR #05` | `BI.1` — Modelo Estrela + Power BI `.pbip` v1 (Visão Executiva) | Planejada |
 
-O mapa completo das fases está em [docs/TRILHA-PRS.md](docs/TRILHA-PRS.md) e o contrato do BI em [bi/README.md](bi/README.md).
+O mapa completo das fases está em [docs/TRILHA-PRS.md](docs/TRILHA-PRS.md), as decisões de arquitetura em [docs/ARQUITETURA-E-DECISOES.md](docs/ARQUITETURA-E-DECISOES.md) e o contrato do BI em [bi/README.md](bi/README.md).
 
 ## Como rodar os testes localmente
 
