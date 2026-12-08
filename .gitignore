@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados gerados localmente (apenas amostras pequenas em data/sample/ sobem)
+data/bronze/*.csv
+data/silver/*.parquet
+data/gold/*.duckdb
+!data/sample/*.csv
+
+# Power BI (.pbip - ignora cache e configs locais, mantém TMDL e PBIR)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix
