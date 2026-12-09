@@ -4,13 +4,13 @@ Cada etapa do projeto entra por branch e Pull Request validado pelo `pytest` no 
 
 ## Bloco Inicial (Fase 0 + BI v1)
 
-| PR | Escopo |
+| Etapa | Escopo |
 |---|---|
-| [PR #01](https://github.com/magalhes/helpdesk-analytics-ai/pull/1) | Gerador base de tickets sintéticos (`Faker` e `random.Random`, semente fixa, colunas base e pesos) e CI com `pytest`. |
-| `PR #02` | Sazonalidade semanal, picos plantados, tempos de resposta/resolução, regra causal de SLA e CSAT (`numpy`). |
-| `PR #03` | Assuntos e descrições sintéticas em PT-BR via API de LLM (JSON validado, log de tokens e custo) e sujeira controlada na camada `bronze`. |
-| `PR #04` | Pipeline `bronze -> silver` (`cleaning.py`) com limpeza de nulos, duplicatas, textos e datas e testes no `pytest`. |
-| `PR #05` | Modelagem estrela (`gold`) e Power BI `.pbip` v1 (Visão Executiva) em TMDL/PBIR. |
+| 1 ([PR #2](https://github.com/magalhes/helpdesk-analytics-ai/pull/2)) | Gerador base de tickets sintéticos (`Faker` e `random.Random`, semente fixa, colunas base e pesos) e CI com `pytest`. |
+| 2 | Sazonalidade semanal, picos plantados, tempos de resposta/resolução, regra causal de SLA e CSAT (`numpy`). |
+| 3 | Assuntos e descrições sintéticas em PT-BR via API de LLM (JSON validado, log de tokens e custo) e sujeira controlada na camada `bronze`. |
+| 4 | Pipeline `bronze -> silver` (`cleaning.py`) com limpeza de nulos, duplicatas, textos e datas e testes no `pytest`. |
+| 5 | Modelagem estrela (`gold`) e Power BI `.pbip` v1 (Visão Executiva) em TMDL/PBIR. |
 
 ## Fases 1 a 7
 
