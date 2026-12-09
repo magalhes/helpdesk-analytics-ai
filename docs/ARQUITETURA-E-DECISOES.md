@@ -17,7 +17,7 @@ Registro das decisões técnicas que orientam o projeto Helpdesk Analytics & AI.
 ### ADR-03: Power BI em formato .pbip no Git
 
 - Contexto: arquivos `.pbix` binários não mostram diferenças de modelo nem de medidas DAX no Git.
-- Decisão: usar o formato `.pbip` com modelo semântico em TMDL e layout em PBIR a partir da PR #05.
+- Decisão: usar o formato `.pbip` com modelo semântico em TMDL e layout em PBIR a partir da etapa 5.
 - Consequência: alterações de modelo estrela e medidas DAX ficam legíveis e revisáveis nos Pull Requests.
 
 ### ADR-04: Dados sintéticos e sem dados pessoais
