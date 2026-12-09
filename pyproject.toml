@@ -1,7 +1,7 @@
 [project]
 name = "helpdesk-analytics-ai"
 version = "0.1.0"
-description = "Plataforma evolutiva de Analytics, Engenharia de Dados, Power BI (.pbip) e IA Aplicada para Suporte (100% dados sinteticos)"
+description = "Projeto de estudo: engenharia de dados, Power BI e IA aplicada a suporte, com dados sinteticos."
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]
