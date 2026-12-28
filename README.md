@@ -11,8 +11,8 @@ Projeto no início. A tabela diz o que roda hoje e o que está planejado. Ela é
 | Área | Estado | Como conferir |
 |---|---|---|
 | Estrutura do projeto e execução dos testes | Feito | `pytest -v` |
-| Gerador de tickets sintéticos (`src/helpdesk/generator.py`) | Em andamento, pull request #2 | ainda não está na `main` |
-| CI nos pull requests (GitHub Actions) | Em andamento, pull request #2 | ainda não está na `main` |
+| Gerador de tickets sintéticos (`src/helpdesk/generator.py`) | Feito | `pytest -v` e `notebooks/01_gerador_de_tickets.ipynb` |
+| CI nos pull requests (GitHub Actions) | Feito | aba Actions |
 | Sazonalidade, regras de SLA e CSAT | Planejado | |
 | Limpeza dos dados (bronze para silver) | Planejado | |
 | Recursos de LLM com avaliação (saída em JSON, checagens determinísticas) | Planejado | |
@@ -22,15 +22,34 @@ Projeto no início. A tabela diz o que roda hoje e o que está planejado. Ela é
 
 ```bash
 pip install -r requirements.txt
+pip install -e .
 pytest -v
 ```
 
 Requer Python 3.11 ou mais novo.
 
+## Exemplo
+
+```python
+from helpdesk.generator import gerar_lote_tickets
+
+df = gerar_lote_tickets(qtd=3, semente=42)
+print(df.to_string(index=False))
+```
+
+| ticket_id | criado_em | cliente_nome | canal | fila | prioridade | status |
+|---|---|---|---|---|---|---|
+| TCK-00001 | 2026-01-21 11:00:00 | Brenda Alves | Portal | Integracao | Baixa | Fechado |
+| TCK-00002 | 2026-01-24 11:00:00 | Sra. Isabelly Câmara | Portal | Infraestrutura | Media | Resolvido |
+| TCK-00003 | 2026-01-03 14:00:00 | Cauã Rocha | Email | Infraestrutura | Media | Fechado |
+
+Os nomes podem mudar conforme a versão do Faker; o resto depende só da semente.
+
 ## Estrutura
 
 - `src/helpdesk/`: pacote Python.
 - `tests/`: testes com `pytest`.
+- `notebooks/`: análises exploratórias em Jupyter (`01_gerador_de_tickets.ipynb`).
 - `bi/`: notas do projeto Power BI (o `.pbip` ainda não está no repositório).
 - `docs/`: arquitetura e decisões.
 
